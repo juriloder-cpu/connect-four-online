@@ -1,6 +1,5 @@
 # fly.toml - Connect Four Online
-# The line 'app = "..."' is added automatically the first time you run 'fly launch'.
-
+app = "connect-four-online"
 primary_region = "fra"
 
 [http_service]
