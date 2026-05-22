@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0d1017" />
+
+  <title>Connect Four Online – Play Free vs Computer or a Friend</title>
+  <meta name="description" content="Play Connect Four online for free. Challenge the computer or invite a friend via link for a real-time four-in-a-row match. No download, mobile-friendly." />
+  <meta name="robots" content="index, follow" />
+  <meta name="keywords" content="connect four online, connect 4, four in a row, play connect four, online board game" />
+  <link rel="canonical" href="/" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Connect Four Online – Play Free vs Computer or a Friend" />
+  <meta property="og:description" content="Play Connect Four online for free. Challenge the computer or invite a friend via link for a real-time four-in-a-row match." />
+  <meta property="og:site_name" content="Connect Four Online" />
+  <meta property="og:image" content="og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Connect Four Online – Play Free vs Computer or a Friend" />
+  <meta name="twitter:description" content="Play Connect Four online for free. Challenge the computer or invite a friend via link." />
+  <meta name="twitter:image" content="og-image.svg" />
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%231b2233'/><circle cx='36' cy='52' r='17' fill='%23f0584f'/><circle cx='70' cy='52' r='17' fill='%23f5c046'/></svg>" />
+  <link rel="stylesheet" href="style.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "VideoGame",
+    "name": "Connect Four Online",
+    "description": "Free online Connect Four. Play the classic four-in-a-row game against the computer or against a friend in real time via a shared link.",
+    "image": "og-image.svg",
+    "url": "/",
+    "genre": ["Board Game", "Strategy Game"],
+    "gamePlatform": "Web Browser",
+    "applicationCategory": "GameApplication",
+    "operatingSystem": "Any",
+    "playMode": ["SinglePlayer", "MultiPlayer"],
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    }
+  }
+  </script>
+</head>
+<body>
+  <main id="app">
+    <!-- Menu -->
+    <section id="menu" class="screen">
+      <header class="brand">
+        <h1>Connect Four <span>Online</span></h1>
+        <p>The classic four-in-a-row game — play free vs the computer or a friend.</p>
+      </header>
+      <nav class="menu" aria-label="Game modes">
+        <button class="mode" data-mode="local">
+          <span class="mode-text">
+            <span class="mode-name">Local 2-Player</span>
+            <span class="mode-desc">Two players, one device</span>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">›</span>
+        </button>
+        <button class="mode" data-mode="ai">
+          <span class="mode-text">
+            <span class="mode-name">Play vs Computer</span>
+            <span class="mode-desc">Challenge the AI</span>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">›</span>
+        </button>
+        <button class="mode" data-mode="online">
+          <span class="mode-text">
+            <span class="mode-name">Online with a Friend</span>
+            <span class="mode-desc">Invite via link</span>
+          </span>
+          <span class="mode-arrow" aria-hidden="true">›</span>
+        </button>
+      </nav>
+      <section class="info">
+        <h2>Play Connect Four online — free</h2>
+        <p>Connect Four Online is a free browser version of the classic four-in-a-row strategy game. Drop your discs, block your opponent, and be the first to line up four. It works on phone, tablet and desktop — no download and no sign-up.</p>
+        <h2>How to play</h2>
+        <p>Two players take turns dropping coloured discs into a grid of seven columns and six rows. Each disc falls to the lowest free slot. The first player to connect four discs in a row — horizontally, vertically or diagonally — wins the game.</p>
+        <h2>Game modes</h2>
+        <ul>
+          <li><strong>Local 2-player</strong> — play against a friend on the same device.</li>
+          <li><strong>Vs computer</strong> — test yourself against the AI opponent.</li>
+          <li><strong>Online with a friend</strong> — create a game and share the link to play in real time.</li>
+        </ul>
+      </section>
+    </section>
+
+    <!-- Online lobby -->
+    <section id="lobby" class="screen hidden">
+      <button class="back" data-action="leave">‹ Menu</button>
+      <div id="lobby-body" class="lobby-body"></div>
+    </section>
+
+    <!-- Game -->
+    <section id="game" class="screen hidden">
+      <button class="back" data-action="leave">‹ Menu</button>
+      <div id="status" class="status"></div>
+      <div id="board" class="board"></div>
+      <div class="game-foot">
+        <button id="restart" class="btn btn-primary">New Game</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="game.js"></script>
+  <script src="ai.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

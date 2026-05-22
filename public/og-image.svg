@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="8%" r="85%">
+      <stop offset="0%" stop-color="#1f2942" />
+      <stop offset="60%" stop-color="#0d1017" />
+    </radialGradient>
+    <radialGradient id="red" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ff7d75" />
+      <stop offset="62%" stop-color="#f0584f" />
+      <stop offset="100%" stop-color="#b83a33" />
+    </radialGradient>
+    <radialGradient id="yellow" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ffd874" />
+      <stop offset="62%" stop-color="#f5c046" />
+      <stop offset="100%" stop-color="#c08a1e" />
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <text x="600" y="252" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="104" font-weight="800" fill="#eef1f7">Connect Four <tspan fill="#6d8bff">Online</tspan></text>
+  <text x="600" y="322" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="35" fill="#8b93a7">Play the classic four-in-a-row game — free</text>
+  <g>
+    <circle cx="376" cy="462" r="50" fill="url(#red)" />
+    <circle cx="488" cy="462" r="50" fill="url(#yellow)" />
+    <circle cx="600" cy="462" r="50" fill="url(#red)" />
+    <circle cx="712" cy="462" r="50" fill="url(#yellow)" />
+    <circle cx="824" cy="462" r="50" fill="url(#red)" />
+  </g>
+</svg>
